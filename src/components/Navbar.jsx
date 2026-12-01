@@ -22,6 +22,7 @@ function Navbar() {
       <div className={`nav-menu ${menuOpen ? 'open': ''}`}>
       <div className="nav-links">
       <NavLink to={'/'} className='nav-item' onClick={closeMenu}>Home</NavLink>
+      <NavLink to={'/browser-menu'} className='nav-item' onClick={closeMenu}>Browser Menu</NavLink>
       <NavLink to={'/special-offers'} className='nav-item'  onClick={closeMenu}>Special Offers</NavLink>
       <NavLink to={'/restaurants'} className='nav-item'  onClick={closeMenu}>Restaurants</NavLink>
       <NavLink to={'/track-order'} className='nav-item'  onClick={closeMenu}>Track Order</NavLink>
