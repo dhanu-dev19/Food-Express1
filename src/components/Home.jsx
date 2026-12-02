@@ -1,5 +1,7 @@
 import React,{useState} from "react";
 import HeroImage from '../assets/images/main-desktop.png';
+import DealsCards from "./DealsCards";
+import PopularResturants from "./PopularResturants";
 function Home(){
 
   const [pincode, setPincode] = useState("");
@@ -18,7 +20,8 @@ function Home(){
 
   }
   return(
-  <div className="hero-container">
+    <div className="home-page">
+     <div className="hero-container">
     <img src={HeroImage} alt="Hero banner" className="hero-image"/>
     <form className="hero-search-wrapper" onSubmit={handleSearch}>
       <label htmlFor="pincode-input" className="hero-label">
@@ -40,11 +43,13 @@ function Home(){
 
         {error && <p className="error-message">{error}</p>}
     </form>
+      </div>
+      <DealsCards/>
+      <PopularResturants/>
+    </div>
 
 
 
-
-  </div>
   )
 }
 

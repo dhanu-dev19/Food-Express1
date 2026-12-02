@@ -30,8 +30,11 @@ function Login() {
       return  user.email === email && user.password === password;
     })
 
+
     if(validUser){
       alert("Login Successfull!");
+      console.log("user Logged",validUser.fname);
+      
       navigate("/");
     }
     else{

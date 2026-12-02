@@ -1,3 +1,12 @@
+*{
+  box-sizing: border-box;
+}
+
+.home-page {
+  width: 100%;
+  padding: 0 24px;
+}
+
 .hero-container{
   position: relative;
   width: 100%;
@@ -17,7 +26,7 @@
 
 .hero-search-wrapper{
   position: absolute;
-  top: 58%;
+  top: 59%;
   left:4.2%;
   width:28%;
   min-width: 290px;
@@ -88,9 +97,18 @@
     box-sizing: border-box;
     background-color: #f8f9fa;
   }
-
+  .hero-image{
+   width: 100%;
+   height: auto;
+   display: block;
+   border-radius: 20px;
+  }
   .search-input {
     padding: 12px 16px;
+  }
+
+  .home-page {
+    padding: 0 16px;
   }
 
   .search-button {

@@ -1,0 +1,15 @@
+*{
+  box-sizing: border-box;
+}
+
+.container{
+   display: flex;
+   align-items: center;
+   justify-content:center ;
+}
+
+.container h1{
+  background-color: antiquewhite;
+  padding: 45px;
+  border-radius: 12px;
+}

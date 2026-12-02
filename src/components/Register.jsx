@@ -6,6 +6,7 @@ import { useNavigate,NavLink } from 'react-router-dom';
 function Register() {
 
    const [formdata, setFormData] = useState({
+    fname:"",
     email:"",
     password:""
   });
@@ -25,6 +26,9 @@ function Register() {
 
   function validation(){
    const newErrors= {};
+
+   if(!formdata.fname.trim())
+    newErrors.fname = "Name is required";
 
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formdata.email))
     newErrors.email = "Enter a valid email";
@@ -51,6 +55,7 @@ function Register() {
       if(userExists){
         alert("Email is already registered!")
         setFormData({
+            fname:"",
             email:"",
             password:""
         })
@@ -70,6 +75,17 @@ function Register() {
       <div  className="login-card">
         <h1 className='login-title'>Register</h1>
       <form className='login-form' onSubmit={handleSubmit}>
+        <label className="form-group"> <span>Full Name</span>
+
+          <input
+        name='fname'
+        placeholder='Enter your Name'
+        value={formdata.fname}
+        onChange={handleChange}
+        />
+        {error.fname && <p className='error-message'>{error.fname}</p>}
+
+        </label>
         <label className="form-group"> <span>Email</span>
 
           <input

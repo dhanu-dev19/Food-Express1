@@ -5,6 +5,8 @@ import './css/Navbar.css'
 import './css/Home.css'
 import './css/Login.css'
 import App from './App.jsx'
+import './css/DealCards.css'
+import './css/PopularRestaurants.css'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

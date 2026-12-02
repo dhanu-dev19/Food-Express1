@@ -3,7 +3,7 @@ function Restaurants() {
 
 
   return(
-    <div>
+    <div className='container'>
       <h1>Choose your Best Resturants</h1>
     </div>
   )
