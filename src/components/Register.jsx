@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate,NavLink } from 'react-router-dom';
 
 
 
@@ -20,8 +20,8 @@ function Register() {
       [name]:value
 
     }));
-
   }
+
 
   function validation(){
    const newErrors= {};
@@ -29,8 +29,9 @@ function Register() {
    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formdata.email))
     newErrors.email = "Enter a valid email";
 
-   if(formdata.passowrd < 8)
-    newErrors.passowrd = "Password must contain at least 8 characters";
+   if(formdata.password.length < 8)
+    newErrors.password = "Password must contain at least 8 characters";
+    console.log(Object.keys(newErrors))
      return newErrors;
   }
 
@@ -49,6 +50,11 @@ function Register() {
       const userExists = existingUsers.some((user) => user.email === formdata.email);
       if(userExists){
         alert("Email is already registered!")
+        setFormData({
+            email:"",
+            password:""
+        })
+        return
       }
 
       existingUsers.push(formdata);
@@ -60,9 +66,11 @@ function Register() {
   }
 
   return(
-    <div>
-      <form onSubmit={handleSubmit}>
-        <label>Email
+    <div  className="login-page">
+      <div  className="login-card">
+        <h1 className='login-title'>Register</h1>
+      <form className='login-form' onSubmit={handleSubmit}>
+        <label className="form-group"> <span>Email</span>
 
           <input
         name='email'
@@ -71,11 +79,11 @@ function Register() {
         onChange={handleChange}
         required
         />
-        {error.email && <p>{error.email}</p>}
+        {error.email && <p className='error-message'>{error.email}</p>}
 
         </label>
 
-        <label>Password
+        <label  className="form-group"> <span>Password</span>
         <input
         name="password"
         placeholder='Enter your Password'
@@ -83,12 +91,14 @@ function Register() {
         onChange={handleChange}
         required
         />
-        {error.password} && <p>{error.password}</p>
+        {error.password && <p className='error-message'>{error.password}</p>}
         </label>
-      <button type='submit'>Register</button>
+      <button type='submit' className="submit-btn">Register</button>
       </form>
-
+        <p className='register-text'>If You Already Have Account? <NavLink to='/login' className='register-link'>Login</NavLink></p>
     </div>
+    </div>
+
   )
 }
 

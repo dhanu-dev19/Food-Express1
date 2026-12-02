@@ -1,26 +1,55 @@
 import React,{useState} from 'react'
+import { NavLink, useNavigate } from 'react-router-dom';
 
 
 function Login() {
+  const navigate = useNavigate();
+  const [error, setErrors] = useState("");
   const [formdata, setFormData] = useState({
     email:"",
     password:""
   });
 
 
-  function handleChange() {
-    
+  function handleChange(event) {
+    const {name, value} = event.target;
+    setFormData((prev) =>({
+      ...prev,
+      [name]:value
+   }))
+
   }
 
-  function handleSubmit(){
+  function handleSubmit(event){
+   event.preventDefault();
+    const users = JSON.parse(localStorage.getItem('users')) || [];
+    const email = formdata.email;
+    const password = formdata.password;
+
+    const validUser = users.find((user) =>{
+      return  user.email === email && user.password === password;
+    })
+
+    if(validUser){
+      alert("Login Successfull!");
+      navigate("/");
+    }
+    else{
+      setErrors('Invalid Email or Password');
+    }
 
   }
 
 
   return (
-    <div>
-      <form onSubmit={handleSubmit}>
-        <label>Email
+
+    <div className="login-page">
+      <div className="login-card">
+         <h1 className='login-title'>Login</h1>
+
+      {error && <p  style={{ color: 'red' }}>{error}</p>}
+       <form className='login-form' onSubmit={handleSubmit}>
+        <label className="form-group"><span>Email</span>
 
           <input
         name='email'
@@ -31,7 +60,8 @@ function Login() {
 
         </label>
 
-        <label>Password
+        <label  className='form-group'>
+          <span>Password</span>
         <input
         name="password"
         placeholder='Enter your Password'
@@ -40,8 +70,11 @@ function Login() {
         />
         </label>
 
-      </form>
+        <button type='submit' className="submit-btn">Login</button>
 
+      </form>
+      <p className='register-text'>Create Your Account? <NavLink to='/register' className='register-link'>Register</NavLink></p>
+      </div>
     </div>
   )
 }
