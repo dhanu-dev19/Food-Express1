@@ -239,5 +239,4 @@ function DealsCards() {
     </section>
   );
 }
-
 export default DealsCards;

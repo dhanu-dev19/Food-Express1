@@ -2,7 +2,34 @@
   box-sizing: border-box;
 }
 
+html, #root, .app-layout {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+
+}
+
+  body {
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 90px;
+
+}
+
+
+#root, .app-layout {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.main-content {
+  flex: 1;
+  padding-top: 90px;
+}
+
 .container{
+
    display: flex;
    align-items: center;
    justify-content:center ;
@@ -13,3 +40,5 @@
   padding: 45px;
   border-radius: 12px;
 }
+
+

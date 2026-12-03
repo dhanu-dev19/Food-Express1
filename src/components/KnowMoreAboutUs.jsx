@@ -35,6 +35,7 @@ function KnowMoreAboutUs() {
 
   const selectedFaq = faqData.find((item) => item.id === active);
 
+
   return (
     <section className="about-section">
 
@@ -45,7 +46,7 @@ function KnowMoreAboutUs() {
 
           <div className="faq-list">
             {faqData.map((item) => (
-              <div key={item.id} className="faq-item">
+              <div  key={item.id} className="faq-item">
                 <button
                   type="button"
                   className={`faq-btn ${active === item.id ? 'active' : ''}`}

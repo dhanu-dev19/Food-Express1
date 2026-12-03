@@ -1,13 +1,13 @@
 import { useState } from 'react'
 import Navbar from './components/Navbar'
 import { Route,BrowserRouter,Routes } from 'react-router-dom'
-import Home from './components/Home'
-import SpecialOffer from './components/SpecialOffer'
-import Restaurants from './components/Restaurants'
-import TrackOrder from './components/TrackOrder'
-import Login from './components/Login'
-import Register from './components/Register'
-import BrowserMenu from './components/BrowserMenu'
+import Home from './pages/Home'
+import SpecialOffer from './pages/SpecialOffer'
+import Restaurants from './pages/Restaurants'
+import TrackOrder from './pages/TrackOrder'
+import Login from './pages/Login'
+import Register from './pages/Register'
+import BrowserMenu from './pages/BrowserMenu'
 
 function App() {
 

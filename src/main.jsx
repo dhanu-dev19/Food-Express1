@@ -8,6 +8,7 @@ import App from './App.jsx'
 import './css/DealCards.css'
 import './css/PopularRestaurants.css'
 import './css/KnowMoreAboutUs.css'
+import './css/Footer.css'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

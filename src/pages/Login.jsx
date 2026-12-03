@@ -1,5 +1,8 @@
 import React,{useState} from 'react'
 import { NavLink, useNavigate } from 'react-router-dom';
+import Button from '../components/atoms/Button';
+import Input from '../components/atoms/Input/Input';
+import Footer from '../components/molecules/Footer';
 
 
 function Login() {
@@ -34,7 +37,7 @@ function Login() {
     if(validUser){
       alert("Login Successfull!");
       console.log("user Logged",validUser.fname);
-      
+
       navigate("/");
     }
     else{
@@ -54,30 +57,30 @@ function Login() {
        <form className='login-form' onSubmit={handleSubmit}>
         <label className="form-group"><span>Email</span>
 
-          <input
-        name='email'
-        placeholder='Enter your Email'
+
+        <Input
+        name={'email'}
+        placeholder={"Enter your Email"}
         value={formdata.email}
         onChange={handleChange}
         />
-
         </label>
 
         <label  className='form-group'>
           <span>Password</span>
-        <input
-        name="password"
-        placeholder='Enter your Password'
+        <Input
+        name={'password'}
+        placeholder={"Enter your Password"}
         value={formdata.password}
         onChange={handleChange}
         />
         </label>
-
-        <button type='submit' className="submit-btn">Login</button>
+        <Button btnname={"Login"} classname={"submit-btn"}/>
 
       </form>
       <p className='register-text'>Create Your Account? <NavLink to='/register' className='register-link'>Register</NavLink></p>
       </div>
+
     </div>
   )
 }

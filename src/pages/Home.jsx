@@ -1,8 +1,12 @@
 import React,{useState} from "react";
 import HeroImage from '../assets/images/main-desktop.png';
-import DealsCards from "./DealsCards";
-import PopularResturants from "./PopularResturants";
-import KnowMoreAboutUs from "./KnowMoreAboutUs";
+import DealsCards from "../components/DealsCards";
+import PopularResturants from "../components/PopularResturants";
+import KnowMoreAboutUs from "../components/KnowMoreAboutUs";
+import StatsBanner from "../components/molecules/StatsBanner";
+import Button from "../components/atoms/Button";
+import Input from "../components/atoms/Input/Input";
+import Footer from "../components/molecules/Footer";
 function Home(){
 
   const [pincode, setPincode] = useState("");
@@ -18,9 +22,9 @@ function Home(){
 
      setError("");
      alert(`Congrats! We deliver your destination ${pincode} `)
-
   }
   return(
+    <>
     <div className="home-page">
      <div className="hero-container">
     <img src={HeroImage} alt="Hero banner" className="hero-image"/>
@@ -29,17 +33,19 @@ function Home(){
           Enter a Pincode to see what we deliver
       </label>
       <div className="search-pill">
-       <input
-       id="pincode-input"
-       type="text"
-       name="pincode"
+
+       <Input
+       id={"pincode-input"}
+       type={"text"}
+       name={"pincode"}
        value={pincode}
-       placeholder="Enter pincode e.g 500000"
+       placeholder={"Enter pincode e.g 500000"}
        onChange={(e) => setPincode(e.target.value)}
-       className="search-input"
-       required
+       className={"search-input"}
+       required={"required"}
        />
-       <button type="submit" className="search-button">Search</button>
+       <Button btnname={"Search"} classname={"search-button"}/>
+
       </div>
 
         {error && <p className="error-message">{error}</p>}
@@ -48,7 +54,14 @@ function Home(){
       <DealsCards/>
       <PopularResturants/>
       <KnowMoreAboutUs />
+      <StatsBanner/>
+
     </div>
+    <Footer/>
+    </>
+
+
+
 
 
 

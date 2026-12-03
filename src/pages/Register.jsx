@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate,NavLink } from 'react-router-dom';
+import Button from '../components/atoms/Button';
 
 
 
@@ -109,7 +110,7 @@ function Register() {
         />
         {error.password && <p className='error-message'>{error.password}</p>}
         </label>
-      <button type='submit' className="submit-btn">Register</button>
+       <Button btnname={"Register"} classname={"submit-btn"}/>
       </form>
         <p className='register-text'>If You Already Have Account? <NavLink to='/login' className='register-link'>Login</NavLink></p>
     </div>
