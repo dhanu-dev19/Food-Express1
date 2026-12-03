@@ -2,6 +2,7 @@ import React,{useState} from "react";
 import HeroImage from '../assets/images/main-desktop.png';
 import DealsCards from "./DealsCards";
 import PopularResturants from "./PopularResturants";
+import KnowMoreAboutUs from "./KnowMoreAboutUs";
 function Home(){
 
   const [pincode, setPincode] = useState("");
@@ -46,6 +47,7 @@ function Home(){
       </div>
       <DealsCards/>
       <PopularResturants/>
+      <KnowMoreAboutUs />
     </div>
 
 
