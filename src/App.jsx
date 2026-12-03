@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Navbar from './components/Navbar'
+import Navbar from './components/molecules/Navbar'
 import { Route,BrowserRouter,Routes } from 'react-router-dom'
 import Home from './pages/Home'
 import SpecialOffer from './pages/SpecialOffer'

@@ -1,6 +1,6 @@
 import React from 'react'
 
-function Card({filterdeal}) {
+function Card({filterdeal=[]}) {
 
 
   return (

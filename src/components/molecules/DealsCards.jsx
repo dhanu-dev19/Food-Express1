@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import Card from '../atoms/Card/Card';
+import Header from '../atoms/Headers/Header';
 
 
  const dealsData = [
@@ -208,9 +209,8 @@ function DealsCards() {
   return (
     <section className="deals-section">
      <div className="deals-header">
-      <h2 className="deals-heading">
-          Up to -40% Food Express exclusive deals
-      </h2>
+      <Header className={"deals-heading"} headername={"Up to -40% Food Express exclusive deals"}/>
+  
        <div className="category-tabs">
         {categories.map((category)=>(
           <button key={category}

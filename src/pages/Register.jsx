@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate,NavLink } from 'react-router-dom';
 import Button from '../components/atoms/Button';
 import Footer from '../components/molecules/Footer';
+import Input from '../components/atoms/Input/Input';
 
 
 
@@ -81,35 +82,36 @@ function Register() {
       <form className='login-form' onSubmit={handleSubmit}>
         <label className="form-group"> <span>Full Name</span>
 
-          <input
-        name='fname'
-        placeholder='Enter your Name'
+        <Input
+        name={'fname'}
+        placeholder={'Enter your Name'}
         value={formdata.fname}
         onChange={handleChange}
         />
+
         {error.fname && <p className='error-message'>{error.fname}</p>}
 
         </label>
         <label className="form-group"> <span>Email</span>
 
-          <input
-        name='email'
-        placeholder='Enter your Email'
-        value={formdata.email}
-        onChange={handleChange}
-        required
+        <Input
+          name={'email'}
+          placeholder={'Enter your Email'}
+          value={formdata.email}
+          onChange={handleChange}
+          required={'required'}
         />
         {error.email && <p className='error-message'>{error.email}</p>}
-
         </label>
 
         <label  className="form-group"> <span>Password</span>
-        <input
-        name="password"
-        placeholder='Enter your Password'
-        value={formdata.password}
-        onChange={handleChange}
-        required
+       
+        <Input
+         name={'password'}
+         placeholder={'Enter your Password'}
+         value={formdata.password}
+         onChange={handleChange}
+         required={'required'}
         />
         {error.password && <p className='error-message'>{error.password}</p>}
         </label>

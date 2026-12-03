@@ -1,4 +1,6 @@
 import React from 'react'
+import Header from './atoms/Headers/Header';
+import PopularCard from './atoms/Card/PopularCard';
 
 const popularRestaurants = [
   {
@@ -43,26 +45,8 @@ const popularRestaurants = [
 function PopularResturants() {
   return (
   <section className="popular-section">
-    <h2 className="popular-heading">Popular Restaurants</h2>
-    <div className="popular-grid">
-      {popularRestaurants.map((restaurant) =>(
-        <div key={restaurant.id} className='restaurant-card'>
-          <div
-              className="restaurant-logo-box"
-              style={{ backgroundColor: restaurant.bgColor }}
-            >
-              <img
-                src={restaurant.logo}
-                alt={restaurant.name}
-                className="restaurant-logo"
-              />
-            </div>
-            <div className="restaurant-name-bar">
-              {restaurant.name}
-            </div>
-        </div>
-      ))}
-    </div>
+    <Header className={"popular-heading"} headername={"Popular Restaurants"}/>
+    <PopularCard popularRestaurants={popularRestaurants}/>
   </section>
   )
 }

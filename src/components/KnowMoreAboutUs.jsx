@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import KnowMore from './atoms/KnowMore';
 
 
 const faqData = [
@@ -44,23 +45,7 @@ function KnowMoreAboutUs() {
 
         <div className="about-box">
 
-          <div className="faq-list">
-            {faqData.map((item) => (
-              <div  key={item.id} className="faq-item">
-                <button
-                  type="button"
-                  className={`faq-btn ${active === item.id ? 'active' : ''}`}
-                  onClick={() => setActiveId(item.id)}
-                >
-                  {item.question}
-                </button>
-
-                {active === item.id && (
-                  <p className="mobile-answer">{item.answer}</p>
-                )}
-              </div>
-            ))}
-          </div>
+          <KnowMore faqData={faqData} active={active}/>
 
           <div className="about-right">
             <div className="steps-grid">

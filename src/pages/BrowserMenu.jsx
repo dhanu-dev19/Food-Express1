@@ -1,14 +1,12 @@
 
 import React from 'react'
 import Footer from '../components/molecules/Footer'
+import DealsCards from '../components/molecules/DealsCards'
 
 function BrowserMenu() {
   return (
     <>
-     <div className='container'>
-     <h1>Explore the browser menu</h1>
-    </div>
-
+     <DealsCards/>
     <Footer/>
     </>
 
