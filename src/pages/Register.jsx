@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate,NavLink } from 'react-router-dom';
 import Button from '../components/atoms/Button';
+import Footer from '../components/molecules/Footer';
 
 
 
@@ -72,6 +73,8 @@ function Register() {
   }
 
   return(
+
+    <>
     <div  className="login-page">
       <div  className="login-card">
         <h1 className='login-title'>Register</h1>
@@ -115,7 +118,8 @@ function Register() {
         <p className='register-text'>If You Already Have Account? <NavLink to='/login' className='register-link'>Login</NavLink></p>
     </div>
     </div>
-
+     <Footer/>
+    </>
   )
 }
 

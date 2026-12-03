@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import Card from '../atoms/Card/Card';
 
 
  const dealsData = [
@@ -221,22 +222,9 @@ function DealsCards() {
         ))}
        </div>
      </div>
+      <Card filterdeal={filterdeal}/>
 
-     <div className="deals-grid">
-      {filterdeal.map((deal)=>(
-        <div key={deal.id} className="deal-card">
-          <img src={deal.image} alt={deal.name} className="deal-image" />
-          <div className="deal-overlay"></div>
-          <span className="discount-badge">{deal.discount}</span>
-
-          <div className="deal-info">
-              <span className="deal-tag">Restaurant • ₹{deal.price}</span>
-              <h3 className="deal-name">{deal.name}</h3>
-          </div>
-        </div>
-      ))}
-     </div>
-    </section>
+  </section>
   );
 }
 export default DealsCards;

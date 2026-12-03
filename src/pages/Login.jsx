@@ -49,6 +49,8 @@ function Login() {
 
   return (
 
+
+    <>
     <div className="login-page">
       <div className="login-card">
          <h1 className='login-title'>Login</h1>
@@ -82,6 +84,9 @@ function Login() {
       </div>
 
     </div>
+
+    <Footer/>
+    </>
   )
 }
 

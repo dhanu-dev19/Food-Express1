@@ -1,6 +1,6 @@
 import React,{useState} from "react";
 import HeroImage from '../assets/images/main-desktop.png';
-import DealsCards from "../components/DealsCards";
+import DealsCards from "../components/molecules/DealsCards";
 import PopularResturants from "../components/PopularResturants";
 import KnowMoreAboutUs from "../components/KnowMoreAboutUs";
 import StatsBanner from "../components/molecules/StatsBanner";
@@ -16,7 +16,7 @@ function Home(){
      event.preventDefault();
 
      if(!/^[1-9][0-9]{5}$/.test(pincode)){
-      setError("Invalid pincode format e.g 500001");
+      setError("Invalid pincode format e.g 500777");
       return;
      }
 
@@ -39,7 +39,7 @@ function Home(){
        type={"text"}
        name={"pincode"}
        value={pincode}
-       placeholder={"Enter pincode e.g 500000"}
+       placeholder={"Enter pincode e.g 500777"}
        onChange={(e) => setPincode(e.target.value)}
        className={"search-input"}
        required={"required"}
