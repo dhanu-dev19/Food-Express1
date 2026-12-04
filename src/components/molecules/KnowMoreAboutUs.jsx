@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import KnowMore from './atoms/KnowMore';
-import '../css/KnowMoreAboutUs.css';
+import KnowMore from '../atoms/KnowMore';
+import '../../css/KnowMoreAboutUs.css';
 
 
 const faqData = [

@@ -1,6 +1,9 @@
 import React from 'react'
+import { useNavigate } from 'react-router-dom'
 
 function RestCard({filteredFood=[]}) {
+
+    const navigate = useNavigate(null);
   return (
     <div>
       <div className="food-grid">
@@ -14,7 +17,7 @@ function RestCard({filteredFood=[]}) {
 
                   <div className="food-right">
                     <img src={image} alt={title} />
-                    <button className="add-btn">+</button>
+                    <button onClick={()=>navigate("/track-order")} className="add-btn">+</button>
                   </div>
                 </div>
               ))}
@@ -23,4 +26,4 @@ function RestCard({filteredFood=[]}) {
   )
 }
 
-export default RestCard
+export default RestCard;

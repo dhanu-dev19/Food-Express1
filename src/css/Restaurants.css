@@ -10,6 +10,20 @@
   overflow-x: hidden;
 }
 
+.popular-section,
+.popular-section * {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.popular-section{
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto 40px auto;
+}
+
+
+
 .res-hero-container {
   width: 100%;
   max-width: 1440px;
