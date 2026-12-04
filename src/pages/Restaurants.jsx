@@ -10,7 +10,7 @@ import GoogleMap from '../components/molecules/GoogleMap';
 function Restaurants() {
 
 
- const src = `"https://www.google.com/maps/embed/v1/MAP_MODE?key=AIzaSyCIorwhGqj4OUvUCGESy-24qqzR4mEsPvs&PARAMETERS"`
+ 
 
   return(
 
