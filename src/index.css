@@ -1,5 +1,6 @@
 *{
   box-sizing: border-box;
+  font-family: sans-serif;
 }
 
 html, #root, .app-layout {
@@ -29,7 +30,6 @@ html, #root, .app-layout {
 }
 
 .container{
-
    display: flex;
    align-items: center;
    justify-content:center ;
@@ -42,3 +42,17 @@ html, #root, .app-layout {
 }
 
 
+@media (max-width: 600px) {
+  .footer-main {
+    padding: 36px 18px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+ 
+
+
+}

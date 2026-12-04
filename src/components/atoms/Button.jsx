@@ -1,9 +1,15 @@
 import React from 'react'
 
-function Button({btnname, classname}) {
+function Button({
+  key,
+  btnname,
+  onClick,
+  classname,
+  type='submit',
+  }) {
   return (
-    <button type='submit' className={classname}>{btnname}</button>
+    <button key={key} type={type} onClick={onClick} className={classname}>{btnname}</button>
   )
 }
 
-export default Button
+export default Button;

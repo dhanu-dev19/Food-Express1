@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import KnowMore from './atoms/KnowMore';
+import '../css/KnowMoreAboutUs.css';
 
 
 const faqData = [
@@ -45,7 +46,7 @@ function KnowMoreAboutUs() {
 
         <div className="about-box">
 
-          <KnowMore faqData={faqData} active={active}/>
+          <KnowMore faqData={faqData} active={active} setActiveId={setActiveId}/>
 
           <div className="about-right">
             <div className="steps-grid">
@@ -88,3 +89,5 @@ function KnowMoreAboutUs() {
 }
 
 export default KnowMoreAboutUs;
+
+

@@ -3,6 +3,7 @@ import { NavLink, useNavigate } from 'react-router-dom';
 import Button from '../components/atoms/Button';
 import Input from '../components/atoms/Input/Input';
 import Footer from '../components/molecules/Footer';
+import '../css/Login.css'
 
 
 function Login() {

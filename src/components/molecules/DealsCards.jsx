@@ -1,12 +1,14 @@
 import React, { useState } from 'react'
 import Card from '../atoms/Card/Card';
 import Header from '../atoms/Headers/Header';
+import CategoryTabs from '../atoms/CategoryTabs';
+import '../../css/DealCards.css'
 
-
- const dealsData = [
+const dealsData = [
   {
     id: 1,
     name: "Chef Burgers Express",
+    restaurant: "Chef Burgers Express",
     category: "Pizza & Fast food",
     price: 200,
     discount: "-40%",
@@ -15,6 +17,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 2,
     name: "Grand Ai Cafe",
+    restaurant: "Grand Ai Cafe",
     category: "Pizza & Fast food",
     price: 150,
     discount: "-20%",
@@ -23,6 +26,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 3,
     name: "Butterbrot Cafe",
+    restaurant: "Butterbrot Cafe",
     category: "Pizza & Fast food",
     price: 120,
     discount: "-17%",
@@ -31,6 +35,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 4,
     name: "Green Bowl Kitchen",
+    restaurant: "Green Bowl Kitchen",
     category: "Vegan",
     price: 180,
     discount: "-30%",
@@ -39,6 +44,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 5,
     name: "Pure Plant Bistro",
+    restaurant: "Pure Plant Bistro",
     category: "Vegan",
     price: 150,
     discount: "-25%",
@@ -47,6 +53,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 6,
     name: "Fresh Leaf Cafe",
+    restaurant: "Fresh Leaf Cafe",
     category: "Vegan",
     price: 120,
     discount: "-15%",
@@ -55,6 +62,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 7,
     name: "Tokyo Roll House",
+    restaurant: "Tokyo Roll House",
     category: "Sushi",
     price: 200,
     discount: "-35%",
@@ -63,6 +71,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 8,
     name: "Sakura Sushi Bar",
+    restaurant: "Sakura Sushi Bar",
     category: "Sushi",
     price: 150,
     discount: "-20%",
@@ -71,6 +80,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 9,
     name: "Kyoto Bento Express",
+    restaurant: "Kyoto Bento Express",
     category: "Sushi",
     price: 120,
     discount: "-10%",
@@ -79,6 +89,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 10,
     name: "Spice Route Grill",
+    restaurant: "Spice Route Grill",
     category: "Others",
     price: 150,
     discount: "-25%",
@@ -87,6 +98,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 11,
     name: "Sweet Cravings Bakery",
+    restaurant: "Sweet Cravings Bakery",
     category: "Others",
     price: 120,
     discount: "-30%",
@@ -95,6 +107,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 12,
     name: "Royal Biryani House",
+    restaurant: "Royal Biryani House",
     category: "Others",
     price: 150,
     discount: "-15%",
@@ -103,6 +116,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 13,
     name: "Chef Burgers Express",
+    restaurant: "Chef Burgers Express",
     category: "Pizza & Fast food",
     price: 200,
     discount: "-40%",
@@ -111,6 +125,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 14,
     name: "Grand Ai Cafe",
+    restaurant: "Grand Ai Cafe",
     category: "Pizza & Fast food",
     price: 150,
     discount: "-20%",
@@ -119,6 +134,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 15,
     name: "Butterbrot Cafe",
+    restaurant: "Butterbrot Cafe",
     category: "Pizza & Fast food",
     price: 120,
     discount: "-17%",
@@ -127,6 +143,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 16,
     name: "Green Bowl Kitchen",
+    restaurant: "Green Bowl Kitchen",
     category: "Vegan",
     price: 180,
     discount: "-30%",
@@ -135,6 +152,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 17,
     name: "Pure Plant Bistro",
+    restaurant: "Pure Plant Bistro",
     category: "Vegan",
     price: 150,
     discount: "-25%",
@@ -143,6 +161,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 18,
     name: "Fresh Leaf Cafe",
+    restaurant: "Fresh Leaf Cafe",
     category: "Vegan",
     price: 120,
     discount: "-15%",
@@ -151,6 +170,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 19,
     name: "Tokyo Roll House",
+    restaurant: "Tokyo Roll House",
     category: "Sushi",
     price: 200,
     discount: "-35%",
@@ -159,6 +179,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 20,
     name: "Sakura Sushi Bar",
+    restaurant: "Sakura Sushi Bar",
     category: "Sushi",
     price: 150,
     discount: "-20%",
@@ -167,6 +188,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 21,
     name: "Kyoto Bento Express",
+    restaurant: "Kyoto Bento Express",
     category: "Sushi",
     price: 120,
     discount: "-10%",
@@ -175,6 +197,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 22,
     name: "Spice Route Grill",
+    restaurant: "Spice Route Grill",
     category: "Others",
     price: 150,
     discount: "-25%",
@@ -183,6 +206,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 23,
     name: "Sweet Cravings Bakery",
+    restaurant: "Sweet Cravings Bakery",
     category: "Others",
     price: 120,
     discount: "-30%",
@@ -191,6 +215,7 @@ import Header from '../atoms/Headers/Header';
   {
     id: 24,
     name: "Royal Biryani House",
+    restaurant: "Royal Biryani House",
     category: "Others",
     price: 150,
     discount: "-15%",
@@ -210,17 +235,12 @@ function DealsCards() {
     <section className="deals-section">
      <div className="deals-header">
       <Header className={"deals-heading"} headername={"Up to -40% Food Express exclusive deals"}/>
-  
-       <div className="category-tabs">
-        {categories.map((category)=>(
-          <button key={category}
-            className={`tab-btn ${selectedcategory === category ? 'active':''}`}
-            onClick={() => setSelectedCategory(category)}
-            >
-            {category}
-          </button>
-        ))}
-       </div>
+
+       <CategoryTabs
+       categories={categories}
+       selectedCategory={selectedcategory}
+       onSelectCategory={setSelectedCategory}
+       />
      </div>
       <Card filterdeal={filterdeal}/>
 

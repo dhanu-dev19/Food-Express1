@@ -7,6 +7,7 @@ import StatsBanner from "../components/molecules/StatsBanner";
 import Button from "../components/atoms/Button";
 import Input from "../components/atoms/Input/Input";
 import Footer from "../components/molecules/Footer";
+import "../css/Home.css"
 function Home(){
 
   const [pincode, setPincode] = useState("");
@@ -20,8 +21,10 @@ function Home(){
       return;
      }
 
-     setError("");
+
      alert(`Congrats! We deliver your destination ${pincode} `)
+     setError("");
+     setPincode("");
   }
   return(
     <>

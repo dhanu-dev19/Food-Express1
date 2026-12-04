@@ -1,6 +1,7 @@
 import React from 'react'
 import Header from './atoms/Headers/Header';
 import PopularCard from './atoms/Card/PopularCard';
+import '../css/PopularRestaurants.css'
 
 const popularRestaurants = [
   {

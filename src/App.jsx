@@ -8,6 +8,7 @@ import TrackOrder from './pages/TrackOrder'
 import Login from './pages/Login'
 import Register from './pages/Register'
 import BrowserMenu from './pages/BrowserMenu'
+import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
 
@@ -25,6 +26,7 @@ function App() {
      <Route path='/track-order' element={<TrackOrder/>} />
      <Route path="/login" element={<Login />} />
      <Route path="/register" element={<Register/>} />
+     <Route path='/not-found' element={<NotFoundPage/>} />
      </Routes>
      </BrowserRouter>
 

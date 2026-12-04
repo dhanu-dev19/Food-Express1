@@ -2,6 +2,7 @@ import React,{useState} from 'react'
 import { Link } from 'react-router-dom';
 import Input from '../atoms/Input/Input';
 import Button from '../atoms/Button';
+import "../../css/Footer.css"
 
 function Footer() {
   const [email, setEmail] = useState("");
@@ -60,8 +61,9 @@ function Footer() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required={"required"}
+
               />
-             <Button btnname={"Subscribe"}/>
+             <Button  btnname={"Subscribe"}/>
             </form>
 
             {subscribed ? (
@@ -107,19 +109,19 @@ function Footer() {
          <div className="footer-links-col">
             <h4 className="footer-col-title">Legal Pages</h4>
             <ul>
-              <li><Link to="/terms">Terms and conditions</Link></li>
-              <li><Link to="/privacy">Privacy</Link></li>
-              <li><Link to="/cookies">Cookies</Link></li>
-              <li><Link to="/modern-slavery">Modern Slavery Statement</Link></li>
+              <li><Link to="/not-found">Terms and conditions</Link></li>
+              <li><Link to="/not-found">Privacy</Link></li>
+              <li><Link to="/not-found">Cookies</Link></li>
+              <li><Link to="/not-found">Modern Slavery Statement</Link></li>
             </ul>
           </div>
           <div className="footer-links-col">
             <h4 className="footer-col-title">Important Links</h4>
             <ul>
-              <li><Link to="/help">Get help</Link></li>
-              <li><Link to="/add-restaurant">Add your restaurant</Link></li>
-              <li><Link to="/deliver">Sign up to deliver</Link></li>
-              <li><Link to="/business">Create a business account</Link></li>
+              <li><Link to="/not-found">Get help</Link></li>
+              <li><Link to="/not-found">Add your restaurant</Link></li>
+              <li><Link to="/register">Sign up to deliver</Link></li>
+              <li><Link to="/not-found">Create a business account</Link></li>
             </ul>
           </div>
       </div>
@@ -132,10 +134,10 @@ function Footer() {
           </p>
 
           <div className="footer-bottom-links">
-            <Link to="/privacy">Privacy Policy</Link>
-            <Link to="/terms">Terms</Link>
-            <Link to="/pricing">Pricing</Link>
-            <Link to="/do-not-sell">Do not sell or share my personal information</Link>
+            <Link to="/not-found">Privacy Policy</Link>
+            <Link to="/not-found">Terms</Link>
+            <Link to="/not-found">Pricing</Link>
+            <Link to="/not-found">Do not sell or share my personal information</Link>
           </div>
         </div>
       </div>
