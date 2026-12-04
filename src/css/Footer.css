@@ -241,10 +241,11 @@
 
   .newsletter-form button {
     padding: 8px 8px;
-    font-size: 14px;
+    font-size: 16px;
   }
    .newsletter-form input {
-    padding: 10px 10px;
+    font-size: 12px ;
+    padding: 12px 12px;
    }
   .footer-bottom-container {
     flex-direction: column;
