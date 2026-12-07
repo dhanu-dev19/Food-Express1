@@ -43,10 +43,12 @@ const popularRestaurants = [
 ];
 
 
-function PopularResturants() {
+function PopularResturants({
+  HeaderName
+}) {
   return (
   <section className="popular-section">
-    <Header className={"popular-heading"} headername={"Popular Restaurants"}/>
+    <Header className={"popular-heading"} headername={HeaderName}/>
     <PopularCard popularRestaurants={popularRestaurants}/>
   </section>
   )

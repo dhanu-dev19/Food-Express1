@@ -3,7 +3,7 @@ import Footer from '../components/molecules/Footer';
 
 function TrackOrder() {
   return (
-  
+
     <>
     <div className='container'>
       <h1>Track Your Order</h1>

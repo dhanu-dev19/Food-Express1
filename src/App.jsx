@@ -1,14 +1,16 @@
-import { useState } from 'react'
+import { lazy, useState } from 'react'
 import Navbar from './components/molecules/Navbar'
 import { Route,BrowserRouter,Routes } from 'react-router-dom'
 import Home from './pages/Home'
-import SpecialOffer from './pages/SpecialOffer'
 import Restaurants from './pages/Restaurants'
 import TrackOrder from './pages/TrackOrder'
 import Login from './pages/Login'
 import Register from './pages/Register'
 import BrowserMenu from './pages/BrowserMenu'
 import NotFoundPage from './pages/NotFoundPage'
+
+
+const SpecialOffer = lazy(() => import('./pages/SpecialOffer'));
 
 function App() {
 

@@ -21,7 +21,8 @@ function Restaurants() {
     <RestaurantInfoCard/>
     <RestaurantMap/>
     <CustomerReviews/>
-    <PopularResturants />
+    <PopularResturants
+    HeaderName={"Similar Restaurants"}/>
     <Footer/>
     </>
 

@@ -14,10 +14,10 @@ function Navbar() {
       <div className="brand-title" onClick={() =>{navigate('/'); closeMenu();} }>Food <span className="brand-badge">Express</span></div>
 
       <button
-      className='hamburger'
-      onClick={()=> setMenuOpen(!menuOpen)}
-      aria-label='Toggle Menu'>
-        {menuOpen ? '✕' : '☰'}
+       className='hamburger'
+       onClick={()=> setMenuOpen(!menuOpen)}
+       aria-label='Toggle Menu'>
+       {menuOpen ? '✕' : '☰'}
       </button>
 
       <div className={`nav-menu ${menuOpen ? 'open': ''}`}>
@@ -38,6 +38,5 @@ function Navbar() {
 
   )
 }
-
 export default Navbar;
 

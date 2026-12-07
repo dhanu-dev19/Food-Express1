@@ -1,4 +1,4 @@
-import React,{useState} from "react";
+import React,{lazy, useState} from "react";
 import HeroImage from '../assets/images/main-desktop.png';
 import DealsCards from "../components/molecules/DealsCards";
 import PopularResturants from "../components/molecules/PopularResturants";
@@ -8,6 +8,7 @@ import Button from "../components/atoms/Buttons/Button";
 import Input from "../components/atoms/Input/Input";
 import Footer from "../components/molecules/Footer";
 import "../css/Home.css"
+
 function Home(){
 
   const [pincode, setPincode] = useState("");
@@ -55,7 +56,8 @@ function Home(){
     </form>
       </div>
       <DealsCards/>
-      <PopularResturants/>
+      <PopularResturants
+      HeaderName={"Popular Restaurants"}/>
       <KnowMoreAboutUs />
       <StatsBanner/>
 
