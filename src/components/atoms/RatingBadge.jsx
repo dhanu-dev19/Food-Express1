@@ -1,5 +1,5 @@
 import React from 'react'
-
+import '../../css/RatingBadge.css'
 function RatingBadge({
   rating = "3.4",
   stars = '★★★★☆',
