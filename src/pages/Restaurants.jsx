@@ -5,12 +5,12 @@ import RestaurantDeal from '../components/molecules/RestaurantDeal';
 import '../css/Restaurants.css'
 import PopularResturants from '../components/molecules/PopularResturants';
 import RestaurantInfoCard from '../components/molecules/RestaurantInfoCard';
-import GoogleMap from '../components/molecules/GoogleMap';
+import RestaurantMap from '../components/molecules/Restaurant/RestaurantMap';
 
 function Restaurants() {
 
 
- 
+
 
   return(
 
@@ -19,6 +19,7 @@ function Restaurants() {
     <RestaurantDeal/>
     <RestaurantInfoCard/>
     <PopularResturants />
+    <RestaurantMap/>
     <Footer/>
     </>
 
