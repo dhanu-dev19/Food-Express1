@@ -1,6 +1,6 @@
 import React from 'react';
 import '../../css/CategoryTabs.css';
-import Button from './Button';
+import Button from './Buttons/Button';
 
 function CategoryTabs({
   categories,

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate,NavLink } from 'react-router-dom';
-import Button from '../components/atoms/Button';
+import Button from '../components/atoms/Buttons/Button';
 import Footer from '../components/molecules/Footer';
 import Input from '../components/atoms/Input/Input';
 
@@ -105,7 +105,7 @@ function Register() {
         </label>
 
         <label  className="form-group"> <span>Password</span>
-       
+
         <Input
          name={'password'}
          placeholder={'Enter your Password'}

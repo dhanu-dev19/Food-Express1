@@ -1,7 +1,7 @@
 import React,{useState} from 'react'
 import { Link } from 'react-router-dom';
 import Input from '../atoms/Input/Input';
-import Button from '../atoms/Button';
+import Button from '../atoms/Buttons/Button';
 import "../../css/Footer.css"
 
 function Footer() {

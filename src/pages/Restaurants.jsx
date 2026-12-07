@@ -6,7 +6,7 @@ import '../css/Restaurants.css'
 import PopularResturants from '../components/molecules/PopularResturants';
 import RestaurantInfoCard from '../components/molecules/RestaurantInfoCard';
 import RestaurantMap from '../components/molecules/Restaurant/RestaurantMap';
-import CustomerReviews from '../components/molecules/Restaurant/CustomerReviews';
+import CustomerReviews from '../components/molecules/CustomerReviews';
 
 function Restaurants() {
 

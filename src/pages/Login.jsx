@@ -1,6 +1,6 @@
 import React,{useState} from 'react'
 import { NavLink, useNavigate } from 'react-router-dom';
-import Button from '../components/atoms/Button';
+import Button from '../components/atoms/Buttons/Button';
 import Input from '../components/atoms/Input/Input';
 import Footer from '../components/molecules/Footer';
 import '../css/Login.css'

@@ -6,7 +6,9 @@ import { useNavigate } from 'react-router-dom';
 
 function BrandName() {
   return (
-    <></>
+    <>
+    
+    </>
   )
 }
 

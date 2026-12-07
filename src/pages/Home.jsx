@@ -4,7 +4,7 @@ import DealsCards from "../components/molecules/DealsCards";
 import PopularResturants from "../components/molecules/PopularResturants";
 import KnowMoreAboutUs from "../components/molecules/KnowMoreAboutUs";
 import StatsBanner from "../components/molecules/StatsBanner";
-import Button from "../components/atoms/Button";
+import Button from "../components/atoms/Buttons/Button";
 import Input from "../components/atoms/Input/Input";
 import Footer from "../components/molecules/Footer";
 import "../css/Home.css"

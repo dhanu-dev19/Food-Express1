@@ -1,6 +1,7 @@
 import React,{useState} from 'react'
-import RatingBadge from '../../atoms/RatingBadge';
-import '../../../css/CustomerReviews.css'
+import RatingBadge from '../atoms/RatingBadge';
+import '../../css/CustomerReviews.css'
+import Button from '../atoms/Buttons/Button';
 const defaultReviews = [
   {
     id: 1,
@@ -62,6 +63,7 @@ function CustomerReviews({
 
   function handlePrevious(){
     setStartIndex((prev) => (prev === 0)? reviews.length-1: prev -1);
+
   }
 
   function handleNext(){
@@ -80,22 +82,21 @@ function CustomerReviews({
           </h2>
 
           <div className="reviews-nav">
-            <button
-              type="button"
-              className="review-arrow-btn"
+
+            <Button
+              type={"button"}
+              classname={"review-arrow-btn"}
               onClick={handlePrevious}
-              aria-label="Previous review"
-            >
-              ‹
-            </button>
-            <button
-              type="button"
-              className="review-arrow-btn"
+              aria-label={"Previous review"}
+              btnname={"‹"}/>
+            <Button
+              type={"button"}
+              classname={"review-arrow-btn"}
               onClick={handleNext}
-              aria-label="Next review"
-            >
-              ›
-            </button>
+              aria-label={"Next review"}
+              btnname={"›"}
+              />
+
           </div>
         </div>
 

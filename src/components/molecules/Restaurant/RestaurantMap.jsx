@@ -28,10 +28,6 @@ function RestaurantMap() {
           </div>
       </div>
       </div>
-
-
-
-
     </section>
   )
 }

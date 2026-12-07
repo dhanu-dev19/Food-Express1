@@ -224,7 +224,9 @@ const dealsData = [
 ];
 
 const categories = ["Vegan","Sushi", "Pizza & Fast food", "Others"];
-function DealsCards() {
+function DealsCards({
+  HeaderName
+}) {
   const [selectedcategory, setSelectedCategory] = useState("Pizza & Fast food");
 
   const filterdeal = dealsData.filter(
@@ -234,7 +236,7 @@ function DealsCards() {
   return (
     <section className="deals-section">
      <div className="deals-header">
-      <Header className={"deals-heading"} headername={"Up to -40% Food Express exclusive deals"}/>
+      <Header className={"deals-heading"} headername={HeaderName}/>
 
        <CategoryTabs
        categories={categories}
