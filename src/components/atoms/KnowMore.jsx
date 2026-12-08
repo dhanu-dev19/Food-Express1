@@ -1,6 +1,6 @@
 import React from 'react'
 
-function KnowMore({faqData, active,setActiveId }) {
+function KnowMore({faqData=[], active,setActiveId }) {
   return (
     <div className="faq-list">
             {faqData.map(({id,question,answer }) => (

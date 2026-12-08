@@ -36,7 +36,7 @@ function KnowMoreAboutUs() {
   const [active, setActiveId] = useState(1);
 
   const selectedFaq = faqData.find((item) => item.id === active);
-
+ 
 
   return (
     <section className="about-section">
