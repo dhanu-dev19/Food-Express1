@@ -5,12 +5,14 @@ import Button from '../Buttons/Button';
 function RestCard({filteredFood=[]}) {
 
 
+    const navigate = useNavigate();
+
     function handleAddToOrder(item){
       localStorage.setItem('activeOrder',JSON.stringify(item));
       navigate('/track-order',{state:{orderItem:item}});
     }
 
-    const navigate = useNavigate(null);
+
   return (
     <div>
       <div className="food-grid">
